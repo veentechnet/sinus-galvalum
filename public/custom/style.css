@@ -1,0 +1,25 @@
+* {
+    font-family: "Signika Negative", sans-serif;
+}
+#show_password {
+    cursor: pointer;
+}
+#myWidget > iframe {
+    width: 100% !important;
+}
+.pt-12 {
+    padding-top: 12vh
+}
+.login-bg {
+    background-image: url('../images/login.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; height: 100vh;
+}
+.nav-link {
+    color: black;
+}
+.active-link {
+    color: darkblue;
+    font-weight: 600;
+}
+.hidden-item {
+    visibility: hidden;
+}

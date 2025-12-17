@@ -1,0 +1,10 @@
+import * as yup from "yup";
+
+export const user_schema = yup.object({
+    id: yup.string().optional(),
+    email: yup.string().required("Wajib Diisi").defined(),
+    name: yup.string().required("Wajib Diisi").defined(),
+    password: yup.string().required("Wajib Diisi").defined(),
+    password_confirmation: yup.string().required("Wajib Diisi").defined(),
+    access: yup.number().optional(),
+});
